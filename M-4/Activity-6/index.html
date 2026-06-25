@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <body>
+    <p>A function can access variables defined inside it.</p>
+
+    <button type="button" onclick="showScore()">Show Score</button>
+
+    <p id="demo"></p>
+    <p id="demo1"></p>
+
+    <script>
+      // Global variable
+      var bonusRuns = 10;
+
+      function showScore() {
+        // Local variable
+        var runs = 50;
+
+        // Accessible inside function
+        document.getElementById("demo").innerHTML =
+          "Total Score = " + (runs + bonusRuns);
+      }
+
+      // Global variable can be accessed outside function
+      document.getElementById("demo1").innerHTML = "Bonus Runs = " + bonusRuns;
+    </script>
+  </body>
+</html>

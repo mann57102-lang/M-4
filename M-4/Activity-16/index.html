@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>JavaScript Functions</h2>
+
+    <p>Calculate total and average cricket runs.</p>
+
+    <p id="demo"></p>
+
+    <script>
+      // Function to find total runs
+      function totalRuns(match1, match2) {
+        return match1 + match2;
+      }
+
+      // Function to find average runs
+      function averageRuns(match1, match2) {
+        return totalRuns(match1, match2) / 2;
+      }
+
+      // Call function
+      let result = averageRuns(80, 60);
+
+      // Display result
+      document.getElementById("demo").innerHTML = result;
+    </script>
+  </body>
+</html>

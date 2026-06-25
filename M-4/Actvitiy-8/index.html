@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>JavaScript String Methods</h2>
+    <p>Cricket String Examples</p>
+
+    <script>
+      // Original string
+      var player = "ViRaT KoHlI";
+
+      // Convert to uppercase
+      document.write(player.toUpperCase());
+
+      document.write("<br>");
+
+      // Convert to lowercase
+      document.write(player.toLowerCase());
+
+      document.write("<br>");
+
+      // Check if string starts with 'V'
+      document.write(player.startsWith("V"));
+
+      document.write("<br>");
+
+      // Test Method (returns true or false)
+
+      var sentence = "Virat Kohli is a great batsman";
+
+      var pattern = new RegExp("batsman");
+
+      var result = pattern.test(sentence);
+
+      document.write(result);
+    </script>
+  </body>
+</html>

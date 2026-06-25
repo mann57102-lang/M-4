@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head> </head>
+
+  <body>
+    <button onclick="calculateRuns(50)">Show Total Runs</button>
+
+    <script>
+      // Function with two parameters
+      function calculateRuns(match1, match2) {
+        // If second value is not provided
+        if (match2 === undefined) {
+          match2 = 25;
+        }
+
+        // Display total runs
+        document.write("Total Runs = " + (match1 + match2));
+      }
+    </script>
+  </body>
+</html>

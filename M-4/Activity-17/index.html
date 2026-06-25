@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My Cricket Stadium</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: lightblue;
+        text-align: center;
+        padding: 30px;
+      }
+
+      h1 {
+        color: darkgreen;
+      }
+
+      #stadium {
+        border: 2px solid darkgreen;
+        width: 350px;
+        margin: 20px auto;
+        padding: 15px;
+        border-radius: 10px;
+        background: white;
+      }
+
+      .team {
+        border: 1px solid green;
+        padding: 8px;
+        margin: 5px;
+        text-align: left;
+      }
+
+      button {
+        background: green;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>My Cricket Stadium</h1>
+
+    <p>Use JavaScript and DOM to add players to teams.</p>
+
+    <!--
+DOM Tree
+
+stadium = Parent Element
+
+team1, team2, captain, totalPlayers
+= Child Elements
+
+Text inside span
+= Text Nodes
+-->
+
+    <div id="stadium">
+      <div class="team">
+        Team A Player:
+        <span id="team1"></span>
+      </div>
+
+      <div class="team">
+        Team B Player:
+        <span id="team2"></span>
+      </div>
+
+      <div class="team">
+        Captain:
+        <span id="captain"></span>
+      </div>
+
+      <div class="team">
+        Total Players:
+        <span id="totalPlayers"></span>
+      </div>
+    </div>
+
+    <br />
+
+    <button onclick="startMatch()">Start Match</button>
+
+    <p id="status"></p>
+
+    <script>
+      function startMatch() {
+        // Task 1
+        // Add player to Team A
+        document.getElementById("team1").innerHTML = "Virat Kohli";
+
+        // Task 2
+        // Add player to Team B
+        document.getElementById("team2").innerHTML = "Rohit Sharma";
+
+        // Task 3
+        // Add captain name
+        document.getElementById("captain").innerHTML = "MS Dhoni";
+
+        // Task 4
+        // Show total players
+        document.getElementById("totalPlayers").innerHTML = "3";
+
+        // Task 5
+        // Change stadium background color
+        document.getElementById("stadium").style.backgroundColor = "lightgreen";
+
+        // Task 6
+        // Display page title using document object
+        document.getElementById("status").innerHTML =
+          document.title + " is ready for the match!";
+      }
+    </script>
+  </body>
+</html>

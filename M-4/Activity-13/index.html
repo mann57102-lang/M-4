@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <body>
+    <p>Finding the highest cricket score using Arguments Object</p>
+
+    <p id="result"></p>
+
+    <script>
+      function highestScore() {
+        var i;
+        var max = 0;
+
+        // Loop through all arguments
+        for (i = 0; i < arguments.length; i++) {
+          if (arguments[i] > max) {
+            max = arguments[i];
+          }
+        }
+
+        return max;
+      }
+
+      document.getElementById("result").innerHTML = highestScore(
+        45,
+        88,
+        76,
+        120,
+        95,
+      );
+    </script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>JavaScript Array Methods</h2>
+    <h2>join() and pop()</h2>
+
+    <p>The join() method combines array elements into a string.</p>
+    <p>The pop() method removes the last element from an array.</p>
+
+    <p id="myjoin"></p>
+    <p id="beforePop"></p>
+    <p id="afterPop"></p>
+
+    <script>
+      // Create an array
+      var players = ["Virat", "Rohit", "Bumrah", "Hardik"];
+
+      // Join all elements with -
+      document.getElementById("myjoin").innerHTML = players.join(" - ");
+
+      // Display original array
+      document.getElementById("beforePop").innerHTML = players;
+
+      // Remove last element
+      players.pop();
+
+      // Display updated array
+      document.getElementById("afterPop").innerHTML = players;
+    </script>
+  </body>
+</html>
